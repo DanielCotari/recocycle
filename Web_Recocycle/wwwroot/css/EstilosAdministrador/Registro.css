@@ -1,0 +1,129 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e6f4ec;
+}
+
+
+.sidebar {
+    width: 200px;
+    background: #064420;
+    color: white;
+    position: fixed;
+    height: 100%;
+    padding-top: 20px;
+}
+
+    .sidebar h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+    }
+
+        .sidebar ul li {
+            margin: 20px 0;
+        }
+
+            .sidebar ul li a {
+                color: white;
+                text-decoration: none;
+                padding: 10px 15px;
+                display: flex;
+                align-items: center;
+                transition: background 0.3s;
+            }
+
+                .sidebar ul li a.active,
+                .sidebar ul li a:hover {
+                    background: #1a7431;
+                    border-radius: 5px;
+                }
+
+
+.form-container {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-reciclaje {
+    width: 60px;
+    height: auto;
+}
+
+.form-registro {
+    margin-top: 20px;
+    background: #d9f3e0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    margin: 0 10px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="password"],
+    .form-group input[type="file"] {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #bbb;
+        border-radius: 5px;
+    }
+
+
+.categorias .checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.checkbox-grid label {
+    font-size: 14px;
+}
+
+.form-footer {
+    text-align: right;
+}
+
+.btn-register {
+    background: #1a7431;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+    .btn-register:hover {
+        background: #145a24;
+    }

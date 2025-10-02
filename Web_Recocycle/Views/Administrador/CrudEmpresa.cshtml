@@ -1,0 +1,92 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = null;
+}
+@model List<Web_Recocycle.Models.Empresa>
+
+<link rel="stylesheet" href="~/css/EstilosAdministrador/Datos.css" />
+<div class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+        <li><a asp-controller="Administrador" asp-action="Index"><i class="bi bi-house"></i> Inicio</a></li>
+        <li><a asp-controller="Administrador" asp-action="Ranking"><i class="bi bi-trophy"></i> Ranking</a></li>
+        <li><a asp-controller="Administrador" asp-action="CrudEmpresa"><i class="bi bi-buildings"></i> Empresas</a></li>
+        <li><a asp-controller="Administrador" asp-action="Premio"><i class="bi bi-gift"></i> Premio</a></li>
+    </ul>
+</div>
+<div class="empresa-panel">
+    <div class="empresa-header">
+        <h2>Registro de Empresa</h2>
+        <a asp-controller="Administrador" asp-action="RegistrarEmpresa" class="btn-registro">REGISTRAR</a>
+
+    </div>
+
+    <div class="empresa-table">
+        <table>
+            <thead>
+                <tr>
+                    <th>Logo</th>
+                    <th>Nombre Empresa</th>
+                    <th>Correo Electrónico</th>
+                    <th>Contacto</th>
+                    <th>Activo</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var empresa in Model)
+                    {
+                        <tr>
+                            <td>
+                                @if (empresa.ImgLogo != null)
+                                {
+                                    var base64 = Convert.ToBase64String(empresa.ImgLogo);
+                                    <img src="data:image/png;base64,@base64" width="50" height="50" />
+                                }
+                            </td>
+                            <td>@empresa.NombreEmpresa</td>
+                            <td>@empresa.Correo</td>
+                            <td>@empresa.Telefono</td>
+                            <td>@(empresa.Estado == 1 ? "Sí" : "No")</td>
+                            <td>
+                                <a asp-action="ModificarEmpresa" asp-route-id="@empresa.IdUsuario">Editar</a>
+                                <a href="javascript:void(0);" onclick="abrirModal(@empresa.IdUsuario)">Eliminar</a>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr><td colspan="6">No hay empresas registradas aún.</td></tr>
+                }
+
+            </tbody>
+        </table>
+    </div>
+    <div id="modalEliminar" class="modal">
+        <div class="modal-content">
+            <p>¿Desea eliminar esta empresa?</p>
+            <div class="modal-buttons">
+                <form id="formEliminar" method="post" asp-controller="Administrador" asp-action="EliminarEmpresa">
+                    <input type="hidden" name="idUsuario" id="idEmpresaEliminar" />
+                    <button type="submit" class="btn-confirmar">Sí, Eliminar</button>
+                    <button type="button" class="btn-cancelar" onclick="cerrarModal()">Cancelar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    function abrirModal(idUsuario) {
+        document.getElementById("idEmpresaEliminar").value = idUsuario;
+        document.getElementById("modalEliminar").style.display = "flex";
+    }
+
+    function cerrarModal() {
+        document.getElementById("modalEliminar").style.display = "none";
+    }
+</script>

@@ -1,0 +1,70 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model Web_Recocycle.Models.Empresa
+@{
+    ViewData["Title"] = "Modificar Empresa";
+    Layout = null;
+}
+<link rel="stylesheet" href="~/css/EstilosAdministrador/Registro.css" />
+
+<div class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+        <li><a asp-controller="Administrador" asp-action="Index"><i class="bi bi-house"></i> Inicio</a></li>
+        <li><a asp-controller="Administrador" asp-action="Ranking"><i class="bi bi-trophy"></i> Ranking</a></li>
+        <li><a asp-controller="Administrador" asp-action="CrudEmpresa" class="active"><i class="bi bi-buildings"></i> Empresas</a></li>
+        <li><a asp-controller="Administrador" asp-action="Premio"><i class="bi bi-gift"></i> Premio</a></li>
+    </ul>
+</div>
+
+<div class="form-container">
+    <div class="form-header">
+        <h2>Modificar de Empresa</h2>
+        <img src="~/images/recycle.png" class="logo-reciclaje" />
+    </div>
+
+    <form method="post" asp-action="ModificarEmpresa" enctype="multipart/form-data" class="form-registro">
+        <input type="hidden" asp-for="IdUsuario" />
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Nombre Empresa</label>
+                <input asp-for="NombreEmpresa" type="text" required />
+            </div>
+            <div class="form-group">
+                <label>Número de contacto</label>
+                <input asp-for="Telefono" type="text" required />
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label>Categoría</label>
+                <input asp-for="Categoria" type="text" required />
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Correo Electrónico</label>
+                <input asp-for="Correo" type="email" required />
+            </div>
+            <div class="form-group upload-logo">
+                <label>Cambiar Logo</label>
+                <input type="file" name="Logo" />
+            </div>
+        </div>
+
+        <div class="form-footer">
+            <button type="submit" class="btn-register">
+                <i class="bi bi-pencil-square"></i> GUARDAR CAMBIOS
+            </button>
+            <a asp-action="CrudEmpresa" class="btn-cancelar">
+                <i class="bi bi-x-circle"></i> CANCELAR
+            </a>
+        </div>
+
+        
+
+    </form>
+</div>

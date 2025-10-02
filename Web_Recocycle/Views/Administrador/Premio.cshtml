@@ -1,0 +1,82 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@{
+    Layout = null;
+}
+
+<!-- Verificación de sesión -->
+
+<link rel="stylesheet" href="~/css/EstilosAdministrador/premio.css" />
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<body>
+    <div class="container">
+
+        <div class="sidebar">
+            <div class="menu-header">
+                <span class="menu-text">Menu</span>
+                <i class="fas fa-bars menu-icon"></i>
+            </div>
+
+            <nav class="menu-nav">
+                <a href="#" class="menu-item">
+                    <i class="fas fa-home"></i>
+                    <span>Inicio</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fas fa-trophy"></i>
+                    <span>Ranking</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fas fa-building"></i>
+                    <span>Empresas</span>
+                </a>
+
+                <a href="#" class="menu-item active">
+                    <i class="fas fa-medal"></i>
+                    <span>Premio</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="main-content">
+            <div class="content-header">
+                <h1>Anuncio de Premios</h1>
+                <i class="fas fa-recycle recycle-icon"></i>
+            </div>
+
+            <div class="prize-form">
+                <h2>Premio del Mes</h2>
+                <p style="color: red; font-weight: bold;">Sesión activa: @(Context.Session.GetInt32("IdUsuario"))</p>
+                <form asp-action="Premio" method="post" enctype="multipart/form-data">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="Nombre" class="form-input" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha">Fecha Límite:</label>
+                        <div class="date-input-wrapper">
+                            <input type="date" id="fecha" name="FechaLimite" class="form-input date-input" required min="@DateTime.Now.ToString("yyyy-MM-dd")">
+                            <i class="fas fa-calendar-alt calendar-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="imagen">Imagen del Premio:</label>
+                        <input type="file" id="imagen" name="ImgPremio" class="form-input" required accept="image/*">
+                    </div>
+
+                    <button type="submit" class="submit-btn">SUBIR ANUNCIO</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+</body>
+
+

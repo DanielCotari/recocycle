@@ -1,0 +1,289 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\views\\administrador\\ranking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:views\\administrador\\ranking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\views\\administrador\\premio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:views\\administrador\\premio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\views\\administrador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:views\\administrador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\views\\administrador\\crudempresa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:views\\administrador\\crudempresa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\views\\usuario\\perfilreciclador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:views\\usuario\\perfilreciclador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\models\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:models\\administrador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\wwwroot\\css\\estilosadministrador\\rakinggeneral.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:wwwroot\\css\\estilosadministrador\\rakinggeneral.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\wwwroot\\css\\estilosadministrador\\ranking.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:wwwroot\\css\\estilosadministrador\\ranking.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\controllers\\administradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:controllers\\administradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\models\\empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:models\\empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\models\\reciclador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:models\\reciclador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\wwwroot\\css\\estilosusuarios\\styleperfilusuario.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:wwwroot\\css\\estilosusuarios\\styleperfilusuario.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\wwwroot\\css\\estilosusuarios\\styleregistroreciclaje.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:wwwroot\\css\\estilosusuarios\\styleregistroreciclaje.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|c:\\users\\jakod\\downloads\\otravez\\web_recocycle\\web_recocycle\\views\\usuario\\registroreciclaje.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1FBF2AB-55B7-4485-87F0-290600EDA570}|Web_Recocycle.csproj|solutionrelative:views\\usuario\\registroreciclaje.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CrudEmpresa.cshtml",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\CrudEmpresa.cshtml",
+              "RelativeDocumentMoniker": "Views\\Administrador\\CrudEmpresa.cshtml",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\CrudEmpresa.cshtml",
+              "RelativeToolTip": "Views\\Administrador\\CrudEmpresa.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T01:45:31.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Administrador\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\Index.cshtml",
+              "RelativeToolTip": "Views\\Administrador\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T01:53:59.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ranking.css",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosAdministrador\\Ranking.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\EstilosAdministrador\\Ranking.css",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosAdministrador\\Ranking.css",
+              "RelativeToolTip": "wwwroot\\css\\EstilosAdministrador\\Ranking.css",
+              "ViewState": "AgIAAMQEAAAAAAAAAAAAAA4FAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-02T01:44:37.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Empresa.cs",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Models\\Empresa.cs",
+              "RelativeDocumentMoniker": "Models\\Empresa.cs",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Models\\Empresa.cs",
+              "RelativeToolTip": "Models\\Empresa.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvx8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:34:40.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Administrador.cs",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Models\\Administrador.cs",
+              "RelativeDocumentMoniker": "Models\\Administrador.cs",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Models\\Administrador.cs",
+              "RelativeToolTip": "Models\\Administrador.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:34:36.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ranking.cshtml",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\Ranking.cshtml",
+              "RelativeDocumentMoniker": "Views\\Administrador\\Ranking.cshtml",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\Ranking.cshtml",
+              "RelativeToolTip": "Views\\Administrador\\Ranking.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwEIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T01:19:36.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdministradorController.cs",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Controllers\\AdministradorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdministradorController.cs",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Controllers\\AdministradorController.cs",
+              "RelativeToolTip": "Controllers\\AdministradorController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:17:30.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Premio.cshtml",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\Premio.cshtml",
+              "RelativeDocumentMoniker": "Views\\Administrador\\Premio.cshtml",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Administrador\\Premio.cshtml",
+              "RelativeToolTip": "Views\\Administrador\\Premio.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T02:06:59.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RakingGeneral.css",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosAdministrador\\RakingGeneral.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\EstilosAdministrador\\RakingGeneral.css",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosAdministrador\\RakingGeneral.css",
+              "RelativeToolTip": "wwwroot\\css\\EstilosAdministrador\\RakingGeneral.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-02T01:45:15.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PerfilReciclador.cshtml",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Usuario\\PerfilReciclador.cshtml",
+              "RelativeDocumentMoniker": "Views\\Usuario\\PerfilReciclador.cshtml",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Usuario\\PerfilReciclador.cshtml",
+              "RelativeToolTip": "Views\\Usuario\\PerfilReciclador.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T00:49:51.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T01:14:06.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T01:00:08.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "stylePerfilUsuario.css",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosUsuarios\\stylePerfilUsuario.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\EstilosUsuarios\\stylePerfilUsuario.css",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosUsuarios\\stylePerfilUsuario.css",
+              "RelativeToolTip": "wwwroot\\css\\EstilosUsuarios\\stylePerfilUsuario.css",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAIwJYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-01T00:57:25.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Reciclador.cs",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Models\\Reciclador.cs",
+              "RelativeDocumentMoniker": "Models\\Reciclador.cs",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Models\\Reciclador.cs",
+              "RelativeToolTip": "Models\\Reciclador.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAA8wBQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T00:50:44.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "styleRegistroReciclaje.css",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosUsuarios\\styleRegistroReciclaje.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\EstilosUsuarios\\styleRegistroReciclaje.css",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\wwwroot\\css\\EstilosUsuarios\\styleRegistroReciclaje.css",
+              "RelativeToolTip": "wwwroot\\css\\EstilosUsuarios\\styleRegistroReciclaje.css",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAAANgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-01T00:48:06.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegistroReciclaje.cshtml",
+              "DocumentMoniker": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Usuario\\RegistroReciclaje.cshtml",
+              "RelativeDocumentMoniker": "Views\\Usuario\\RegistroReciclaje.cshtml",
+              "ToolTip": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Views\\Usuario\\RegistroReciclaje.cshtml",
+              "RelativeToolTip": "Views\\Usuario\\RegistroReciclaje.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T00:46:33.921Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

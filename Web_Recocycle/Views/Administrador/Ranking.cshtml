@@ -1,0 +1,90 @@
+﻿@model List<Web_Recocycle.Models.Reciclador>
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="~/css/EstilosAdministrador/Ranking.css" />
+    <link rel="stylesheet" href="~/css/EstilosAdministrador/RankingGeneral.css" />
+</head>
+<body>
+    <div class="admin-ranking">
+        <!-- Panel lateral y encabezado -->
+        <div class="rectangle"></div>
+        <img class="img" src="img/rectangle-30.svg" />
+        <div class="text-wrapper">9</div>
+        <div class="div">10</div>
+        <div class="rectangle-2"></div>
+        <div class="rectangle-3"></div>
+        <div class="text-wrapper-2">Menu</div>
+        <div class="text-wrapper-3">Ranking</div>
+        <div class="rectangle-4"></div>
+        <div class="text-wrapper-4">Empresas</div>
+        <img class="menu" src="img/menu-1.png" />
+        <img class="tabla-de" src="img/icons8-tabla-de-posiciones-50-1.png" />
+        <img class="line" src="img/line-1.svg" />
+        <img class="line-2" src="img/line-2.svg" />
+        <div class="rectangle-5"></div>
+        <div class="text-wrapper-5">Premio</div>
+        <img class="line-3" src="img/line-3.svg" />
+        <img class="empresa" src="img/icons8-empresa-64-1.png" />
+        <img class="premio" src="img/icons8-premio-50-1.png" />
+
+        <!-- Encabezado de tabla -->
+        <div class="text-wrapper-41">RANKING DE RECICLAJE</div>
+        <div class="text-wrapper-42">Top</div>
+        <div class="text-wrapper-43">Puntos</div>
+        <div class="text-wrapper-44">Nombre</div>
+
+        <!-- Ranking dinámico -->
+        <div class="card-body">
+            <div class="ranking">
+                <h3>Top 10 Recicladores</h3>
+
+                @if (Model == null || !Model.Any())
+                {
+                    <p>No hay datos en el ranking.</p>
+                }
+                else
+                {
+                    <ol class="ranking-list">
+                        @for (int i = 0; i < Model.Count; i++)
+                        {
+                            var r = Model[i];
+                            <li class="rank-item rank-@((i + 1))">
+                                <span class="position">@((i + 1)).</span>
+
+                                <img class="imgPerfil"
+                                     src="@(r.ImgPerfil != null ? $"data:image/jpeg;base64,{Convert.ToBase64String(r.ImgPerfil)}" : Url.Content("~/imagenes/PerfilPredeterminado.jpg"))"
+                                     alt="Foto de @r.Nombres" />
+
+                                <span class="name">@r.Nombres @r.Apellidos</span>
+                                <span class="points">@r.Puntos pts</span>
+                            </li>
+                        }
+                    </ol>
+                }
+            </div>
+        </div>
+
+        <!-- Elementos decorativos y navegación -->
+        <div class="ellipse-13"></div>
+        <div class="text-wrapper-37">Inicio</div>
+        <img class="casa" src="img/icons8-casa-50-2.png" />
+        <img class="line-4" src="img/line-8.svg" />
+        <img class="image" src="img/image-2.png" />
+        <div class="text-wrapper-38">1</div>
+        <div class="ellipse-14"></div>
+        <div class="ellipse-15"></div>
+        <div class="text-wrapper-39">2</div>
+        <div class="text-wrapper-40">3</div>
+        <img class="image-2" src="img/image-3.png" />
+        <div class="component"><div class="aceptar"></div></div>
+        <img class="imagen" src="img/imagen-2025-09-10-070632188-removebg-preview-2.png" />
+        <div class="text-wrapper-45">Resetear Puntos</div>
+    </div>
+</body>
+</html>

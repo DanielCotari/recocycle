@@ -1,0 +1,76 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Registro de Empresa";
+    Layout = null;
+}
+
+<link rel="stylesheet" href="~/css/EstilosAdministrador/Registro.css" />
+
+<div class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+        <li><a asp-controller="Administrador" asp-action="Index"><i class="bi bi-house"></i> Inicio</a></li>
+        <li><a asp-controller="Administrador" asp-action="Ranking"><i class="bi bi-trophy"></i> Ranking</a></li>
+        <li><a asp-controller="Administrador" asp-action="CrudEmpresa" class="active"><i class="bi bi-buildings"></i> Empresas</a></li>
+        <li><a asp-controller="Administrador" asp-action="Premio"><i class="bi bi-gift"></i> Premio</a></li>
+    </ul>
+</div>
+
+<div class="form-container">
+    <div class="form-header">
+        <h2>Registro de Empresa</h2>
+        <img src="~/images/recycle.png" class="logo-reciclaje" />
+    </div>
+
+    <form method="post" asp-action="RegistrarEmpresa" enctype="multipart/form-data" class="form-registro">
+        <div class="form-row">
+            <div class="form-group">
+                <label>Nombre Empresa</label>
+                <input type="text" name="nombreEmpresa" required />
+            </div>
+            <div class="form-group">
+                <label>Número de contacto</label>
+                <input type="text" name="telefono" required />
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Correo Electrónico</label>
+                <input type="email" name="correo" required />
+            </div>
+            <div class="form-group">
+                <label>Contraseña</label>
+                <input type="password" name="contraseña" required />
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group upload-logo">
+                <label>Subir Logo</label>
+                <input type="file" name="logo" />
+            </div>
+
+            <div class="form-group categorias">
+                <label>Categorías que Maneja</label>
+                <div class="checkbox-grid">
+                    <label><input type="checkbox" name="categoria" value="Carton" /> Cartón</label>
+                    <label><input type="checkbox" name="categoria" value="Vidrios" /> Vidrios</label>
+                    <label><input type="checkbox" name="categoria" value="Todo" /> Todo</label>
+                    <label><input type="checkbox" name="categoria" value="Baterias" /> Baterías</label>
+                    <label><input type="checkbox" name="categoria" value="Electronicos" /> Electrónicos</label>
+                    <label><input type="checkbox" name="categoria" value="Organicos" /> Orgánicos</label>
+                    <label><input type="checkbox" name="categoria" value="Papel" /> Papel</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-footer">
+            <button type="submit" class="btn-register">
+                <i class="bi bi-person-plus"></i> REGISTER
+            </button>
+        </div>
+    </form>
+</div>

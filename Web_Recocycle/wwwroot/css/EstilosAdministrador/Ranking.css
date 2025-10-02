@@ -1,0 +1,1294 @@
+﻿.admin-ranking {
+    background-color: #ffffff;
+    overflow: hidden;
+    width: 100%;
+    min-width: 1438px;
+    min-height: 855px;
+    position: relative;
+}
+
+    .admin-ranking .rectangle {
+        position: absolute;
+        top: 0;
+        left: -16px;
+        width: 335px;
+        height: 867px;
+        background-color: #0b3d0b;
+    }
+
+    .admin-ranking .img {
+        position: absolute;
+        top: 0;
+        left: 321px;
+        width: 1117px;
+        height: 855px;
+    }
+
+    .admin-ranking .text-wrapper {
+        top: 984px;
+        left: 457px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .div {
+        top: 1057px;
+        left: 457px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .rectangle-2 {
+        position: absolute;
+        top: 182px;
+        left: -7px;
+        width: 326px;
+        height: 97px;
+        background-color: #37810f;
+    }
+
+    .admin-ranking .rectangle-3 {
+        position: absolute;
+        top: 297px;
+        left: -4px;
+        width: 320px;
+        height: 97px;
+        background-color: #0b3d0b;
+    }
+
+    .admin-ranking .text-wrapper-2 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 30px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-3 {
+        position: absolute;
+        top: 199px;
+        left: 85px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .rectangle-4 {
+        position: absolute;
+        top: 88px;
+        left: -18px;
+        width: 334px;
+        height: 88px;
+        background-color: #0b3d0b;
+    }
+
+    .admin-ranking .text-wrapper-4 {
+        position: absolute;
+        top: 321px;
+        left: 84px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .menu {
+        position: absolute;
+        top: 11px;
+        left: 264px;
+        width: 41px;
+        height: 41px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .tabla-de {
+        position: absolute;
+        top: 199px;
+        left: 23px;
+        width: 62px;
+        height: 62px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .line {
+        top: 278px;
+        width: 319px;
+        position: absolute;
+        left: 0;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-ranking .line-2 {
+        top: 400px;
+        width: 318px;
+        position: absolute;
+        left: 0;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-ranking .rectangle-5 {
+        position: absolute;
+        top: 403px;
+        left: -57px;
+        width: 375px;
+        height: 110px;
+        background-color: #0b3d0b;
+    }
+
+    .admin-ranking .text-wrapper-5 {
+        position: absolute;
+        top: 443px;
+        left: 85px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .line-3 {
+        top: 522px;
+        width: 319px;
+        position: absolute;
+        left: 0;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-ranking .empresa {
+        position: absolute;
+        top: 321px;
+        left: 23px;
+        width: 61px;
+        height: 61px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .premio {
+        position: absolute;
+        top: 436px;
+        left: 23px;
+        width: 61px;
+        height: 61px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .text-wrapper-6 {
+        top: 447px;
+        left: 531px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-7 {
+        top: 508px;
+        left: 531px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .rectangle-6 {
+        position: absolute;
+        top: 253px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-8 {
+        top: 256px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-9 {
+        top: 257px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-10 {
+        top: 579px;
+        left: 531px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-11 {
+        top: 649px;
+        left: 531px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-12 {
+        top: 913px;
+        left: 457px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse {
+        top: 254px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-7 {
+        position: absolute;
+        top: 319px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-13 {
+        top: 322px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-14 {
+        top: 323px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-2 {
+        top: 320px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-8 {
+        position: absolute;
+        top: 2139px;
+        left: 3336px;
+        width: 606px;
+        height: 45px;
+    }
+
+    .admin-ranking .text-wrapper-15 {
+        top: 1058px;
+        left: 1012px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-16 {
+        top: 1059px;
+        left: 613px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-3 {
+        top: 1056px;
+        left: 544px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-9 {
+        position: absolute;
+        top: 386px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-17 {
+        top: 389px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-18 {
+        top: 390px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-4 {
+        top: 387px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-10 {
+        position: absolute;
+        top: 452px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .rectangle-11 {
+        position: absolute;
+        top: 518px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-19 {
+        top: 521px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-20 {
+        top: 522px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-5 {
+        top: 519px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-12 {
+        position: absolute;
+        top: 584px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-21 {
+        top: 587px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-22 {
+        top: 588px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-6 {
+        top: 585px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-13 {
+        position: absolute;
+        top: 653px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-23 {
+        top: 656px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-24 {
+        top: 657px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-7 {
+        top: 654px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .text-wrapper-25 {
+        top: 716px;
+        left: 531px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .rectangle-14 {
+        position: absolute;
+        top: 720px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-26 {
+        top: 723px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-27 {
+        top: 724px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-8 {
+        top: 721px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .text-wrapper-28 {
+        top: 785px;
+        left: 531px;
+        height: 45px;
+        color: #000000;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .rectangle-15 {
+        position: absolute;
+        top: 789px;
+        left: 610px;
+        width: 615px;
+        height: 54px;
+    }
+
+    .admin-ranking .text-wrapper-29 {
+        top: 792px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-30 {
+        top: 793px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-9 {
+        top: 790px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-16 {
+        position: absolute;
+        top: 2001px;
+        left: 3336px;
+        width: 606px;
+        height: 45px;
+    }
+
+    .admin-ranking .text-wrapper-31 {
+        top: 920px;
+        left: 1012px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-32 {
+        top: 921px;
+        left: 613px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-10 {
+        top: 918px;
+        left: 544px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .rectangle-17 {
+        position: absolute;
+        top: 2068px;
+        left: 3336px;
+        width: 606px;
+        height: 45px;
+    }
+
+    .admin-ranking .text-wrapper-33 {
+        top: 987px;
+        left: 1012px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-34 {
+        top: 988px;
+        left: 613px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-11 {
+        top: 985px;
+        left: 544px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .text-wrapper-35 {
+        top: 455px;
+        left: 1086px;
+        position: absolute;
+        width: 87px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-36 {
+        top: 456px;
+        left: 687px;
+        position: absolute;
+        width: 269px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #000000;
+        font-size: 15px;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-12 {
+        top: 453px;
+        left: 618px;
+        background-color: #6f6969;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .ellipse-13 {
+        top: 253px;
+        left: 540px;
+        background-color: #ffcc00;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .text-wrapper-37 {
+        position: absolute;
+        top: 103px;
+        left: 85px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .casa {
+        position: absolute;
+        top: 113px;
+        left: 35px;
+        width: 49px;
+        height: 49px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .line-4 {
+        top: 180px;
+        width: 318px;
+        position: absolute;
+        left: 0;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-ranking .image {
+        top: 18px;
+        left: 1288px;
+        width: 109px;
+        height: 109px;
+        position: absolute;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .text-wrapper-38 {
+        top: 252px;
+        left: 527px;
+        height: 45px;
+        color: #ffffff;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .ellipse-14 {
+        top: 319px;
+        left: 540px;
+        background-color: #a1a1a1;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .ellipse-15 {
+        top: 386px;
+        left: 544px;
+        background-color: #c57219;
+        position: absolute;
+        width: 43px;
+        height: 41px;
+        border-radius: 21.5px / 20.5px;
+    }
+
+    .admin-ranking .text-wrapper-39 {
+        top: 316px;
+        left: 527px;
+        height: 47px;
+        color: #ffffff;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-40 {
+        top: 382px;
+        left: 531px;
+        height: 46px;
+        color: #ffffff;
+        position: absolute;
+        width: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .image-2 {
+        top: 664px;
+        left: 1255px;
+        width: 183px;
+        height: 191px;
+        position: absolute;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .text-wrapper-41 {
+        position: absolute;
+        top: 40px;
+        left: 681px;
+        width: 441px;
+        font-family: "Inter-BlackItalic", Helvetica;
+        font-weight: 900;
+        font-style: italic;
+        color: #000000;
+        font-size: 30px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-42 {
+        position: absolute;
+        top: 199px;
+        left: 506px;
+        width: 91px;
+        font-family: "Inter-BlackItalic", Helvetica;
+        font-weight: 900;
+        font-style: italic;
+        color: #000000;
+        font-size: 25px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-43 {
+        position: absolute;
+        top: 199px;
+        left: 1050px;
+        width: 157px;
+        font-family: "Inter-BlackItalic", Helvetica;
+        font-weight: 900;
+        font-style: italic;
+        color: #000000;
+        font-size: 25px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .text-wrapper-44 {
+        position: absolute;
+        top: 202px;
+        left: 665px;
+        width: 167px;
+        font-family: "Inter-BlackItalic", Helvetica;
+        font-weight: 900;
+        font-style: italic;
+        color: #000000;
+        font-size: 25px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .component {
+        position: absolute;
+        top: 108px;
+        left: 839px;
+        width: 156px;
+        height: 48px;
+        background-color: #37810f;
+        border-radius: 5px;
+    }
+
+    .admin-ranking .aceptar {
+        position: absolute;
+        width: 100%;
+        height: 100.00%;
+        top: -2.08%;
+        left: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-text-stroke: 1px #000000;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #fafafa;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-ranking .imagen {
+        position: absolute;
+        top: 105px;
+        left: 839px;
+        width: 54px;
+        height: 54px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-ranking .text-wrapper-45 {
+        position: absolute;
+        top: 113px;
+        left: 892px;
+        width: 94px;
+        font-family: "Inter-Black", Helvetica;
+        font-weight: 900;
+        color: #ffffff;
+        font-size: 15px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }

@@ -1,0 +1,164 @@
+﻿.screen {
+    position: fixed;
+    opacity: 20%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: url('/imagenes/FondoPantalla.jpg') no-repeat center center;
+    background-size: cover;
+    z-index: 0;
+    align-items: center;
+}
+
+.container-welcome {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 40px 60px;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    width: 2000px;
+    height: 650px;
+    max-width: 95%;
+    text-align: center;
+}
+
+
+.options {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    background: #064d1a;
+    color: white;
+    padding: 15px 20px;
+    overflow: hidden;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: black;
+}
+
+.user-score {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btnC {
+    display: inline-block;
+    background: red;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+    height: 50px;
+    width: 180px;
+    font-size: 18px;
+    text-align: center;
+}
+
+    .btnC:hover {
+        background: black;
+        color: white;
+    }
+
+.card-body {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.ranking {
+    width: 50%;
+    background: #064d1a;
+    border-radius: 15px;
+    padding: 15px;
+    color: black;
+}
+
+    .ranking h3 {
+        color: white;
+    }
+
+    .ranking ol {
+        padding-left: 10px;
+        margin: 0;
+    }
+
+    .ranking li {
+        margin-bottom: 8px;
+        display: flex;
+        justify-content: space-between;
+        background-color: lightgray;
+        border-radius: 5px;
+    }
+
+.imgPerfil {
+    height: 30px;
+    width: 30px;
+    border-radius: 20px;
+}
+
+.position {
+    margin-left: 15px;
+}
+
+.points {
+    margin-right: 15px;
+}
+
+.actions {
+    width: 45%;
+    text-align: center;
+    padding: 10px;
+}
+
+    .actions h3 {
+        margin-top: 20px;
+        color: black;
+    }
+
+.btn-action {
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-recycle {
+    background: #0d5e18;
+}
+
+.btn-prize {
+    background: #006400;
+}
