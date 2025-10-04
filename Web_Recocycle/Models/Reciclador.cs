@@ -20,8 +20,8 @@ namespace Web_Recocycle.Models
     {
         public Usuario? Usuario { get; set; }
         public Reciclador? Reciclador { get; set; }
-
         public List<Reciclador>  TopRecicladores { get; set; } = new List<Reciclador>();
+        public Premio Premio { get; set; }
     }
 
     public class DatabaseHelper1
@@ -76,8 +76,8 @@ namespace Web_Recocycle.Models
                 }
             }
 
-            // también llenamos el ranking
             vm.TopRecicladores = Top10Recicladores();
+            vm.Premio = ObtenerPremio();
 
             return vm;
         }
@@ -212,6 +212,38 @@ namespace Web_Recocycle.Models
                 }
             }
         }
+
+        public Premio ObtenerPremio()
+        {
+            var vm = new Premio();
+
+            using (SqlConnection con = new SqlConnection(_connectionString))
+            {
+                con.Open();
+
+                string query = @"SELECT TOP 1 nombre, imgPremio, fechaLimite
+                         FROM Premio
+                         ORDER BY fechaLimite DESC";
+
+                using (SqlCommand cmd = new SqlCommand(query, con))
+                using (SqlDataReader reader = cmd.ExecuteReader())
+                {
+                    if (reader.Read())
+                    {
+                        vm = new Premio
+                        {
+                            Nombre = reader.GetString(0),
+                            ImgPremio = reader.IsDBNull(1) ? null : (byte[])reader[1],
+                            FechaLimite = reader.GetDateTime(2)
+                        };
+                    }
+                }
+            }
+
+            return vm;
+        }
+
+
 
     }
 }

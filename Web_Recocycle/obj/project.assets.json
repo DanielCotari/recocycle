@@ -7911,23 +7911,26 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\jakod\\.nuget\\packages\\": {},
+    "C:\\Users\\Micro\\.nuget\\packages\\": {},
+    "C:\\Program Files\\DevExpress 24.2\\Components\\Offline Packages": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Web_Recocycle.csproj",
+      "projectUniqueName": "C:\\Users\\Micro\\Desktop\\Recocycle_\\Web_Recocycle\\Web_Recocycle.csproj",
       "projectName": "Web_Recocycle",
-      "projectPath": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Web_Recocycle.csproj",
-      "packagesPath": "C:\\Users\\jakod\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\obj\\",
+      "projectPath": "C:\\Users\\Micro\\Desktop\\Recocycle_\\Web_Recocycle\\Web_Recocycle.csproj",
+      "packagesPath": "C:\\Users\\Micro\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Micro\\Desktop\\Recocycle_\\Web_Recocycle\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
+        "C:\\Program Files\\DevExpress 24.2\\Components\\Offline Packages",
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\jakod\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Micro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 24.2.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -7936,6 +7939,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\DevExpress 24.2\\Components\\System\\Components\\Packages": {},
         "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
@@ -7999,7 +8003,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

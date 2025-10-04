@@ -1,8 +1,15 @@
 ﻿@model Web_Recocycle.Models.UsuarioRecicladorViewModel
-@* @model List<UsuarioRecicladorViewModel>    *@
+@using System.Text.Json
 
 @{
     ViewData["Title"] = "Perfil";
+
+    var premioImg = Model.Premio?.ImgPremio != null
+    ? $"data:image/jpeg;base64,{Convert.ToBase64String(Model.Premio.ImgPremio)}"
+    : "/imagenes/PerfilPredeterminado.jpg";
+
+    var premioNombre = Model.Premio?.Nombre ?? "Sin premio disponible";
+    var premioFecha = Model.Premio?.FechaLimite.ToString("dd/MM/yyyy") ?? "Sin fecha";
 }
 
 <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
@@ -70,7 +77,13 @@
 
                     <script>
                         function PremioActual() {
+
+                            const premioImg = "@premioImg";
+                            const premioNombre = "@premioNombre";
+                            const premioFecha = "@premioFecha";
+
                             const style = document.createElement('style');
+
                             style.innerHTML = `
                                 .premio-popup {
                                     background: linear-gradient(#064d1a, black);
@@ -139,28 +152,28 @@
                             `;
                             document.head.appendChild(style);
 
-                            Swal.fire({
-                                title: '<span class="premio-titulo">PREMIO</span>',
-                                html: `
-                                    <div class="premio-imagen-fondo"></div>
-                                    <div class="premio-contenido">
-                                        <h2>1er Premio Recycle</h2>
-                                        <img src="/imagenes/PerfilPredeterminado.jpg" alt="Batidora" />
-                                        <div class="premio-nombre">Batidora</div>
-                                        <p>Disponible hasta el: <strong>31/09/2025</strong></p>
-                                    </div>
-                                `,
-                                confirmButtonText: 'CERRAR',
-                                confirmButtonColor: '#8B0000',
-                                customClass: {
-                                    popup: 'premio-popup',
-                                    confirmButton: 'premio-boton'
-                                },
-                                width: 500,
-                                padding: '20px'
-                            }).then(() => {
-                                window.location.href = '@Url.Action("PerfilReciclador", "Usuario")';
-                            });
+                        Swal.fire({
+                            title: '<span class="premio-titulo">PREMIO</span>',
+                            html: `
+                                                    <div class="premio-imagen-fondo"></div>
+                        <div class="premio-contenido">
+                            <h2>🏆 1er Premio Recycle</h2>
+                            <img src="${premioImg}" alt="Imagen del Premio" class="premio-imagen" />
+                            <div class="premio-nombre">${premioNombre}</div>
+                            <p>Disponible hasta el: <strong>${premioFecha}</strong></p>
+                        </div>
+                            `,
+                            confirmButtonText: 'CERRAR',
+                            confirmButtonColor: '#8B0000',
+                            customClass: {
+                                popup: 'premio-popup',
+                                confirmButton: 'premio-boton'
+                            },
+                            width: 500,
+                            padding: '20px'
+                        }).then(() => {
+                            window.location.href = '@Url.Action("PerfilReciclador", "Usuario")';
+                        });
                         }
                     </script>
                 </div>
