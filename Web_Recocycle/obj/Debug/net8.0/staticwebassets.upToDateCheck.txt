@@ -6,7 +6,6 @@ wwwroot\css\EstilosAdministrador\RakingGeneral.css
 wwwroot\css\EstilosAdministrador\Ranking.css
 wwwroot\css\EstilosAdministrador\Registro.css
 wwwroot\css\EstilosUsuarios\stylePerfilUsuario.css
-wwwroot\css\EstilosUsuarios\styleRegistroReciclaje.css
 wwwroot\css\EstilosUsuarios\styleRegistroUsuario.css
 wwwroot\css\site.css
 wwwroot\css\styleBienvenido.css
@@ -75,3 +74,4 @@ wwwroot\lib\jquery\dist\jquery.js
 wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\css\EstilosUsuarios\styleRegistroReciclaje.css

@@ -74,7 +74,6 @@
     padding: 15px;
     border-radius: 10px;
     color: white;
-    /*margin-right: 150px;*/
 }
 
 .form-columna label {
@@ -154,31 +153,52 @@ textarea {
 }
 
 
-.lista-fechas {
+#lista-Datos {
     list-style: none;
     padding: 0;
     margin-top: 12px;
-    border: 1px solid #ccc;
+    border: none;
     border-radius: 6px;
-    background: #fff;
     min-height: 120px;
     max-height: 180px;
     overflow-y: auto;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
+    text-align: center;
 }
 
-    .lista-fechas li {
+
+.lista-Fecha,
+.lista-Desde,
+.lista-Hasta {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-right: 1px solid #ccc;
+    background-color: white;
+    backdrop-filter: blur(3px);
+}
+
+
+.lista-Hasta {
+    border-right: none;
+}
+
+    .lista-Fecha li,
+    .lista-Desde li,
+    .lista-Hasta li {
         padding: 8px;
         border-bottom: 1px solid #ddd;
         cursor: pointer;
     }
 
-        .lista-fechas li:hover {
+        .lista-Fecha li:hover,
+        .lista-Desde li:hover,
+        .lista-Hasta li:hover {
             background-color: #e0ffe0;
         }
+
 
 .imagenes-bloque {
     display: flex;

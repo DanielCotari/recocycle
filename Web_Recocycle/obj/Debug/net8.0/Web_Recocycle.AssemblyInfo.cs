@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Web_Recocycle")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4362a2f391528f658ba0ce50e11e70b57751e4d5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3036ac5d92ffea286eba1adaf4a6adcfa125158d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Web_Recocycle")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Web_Recocycle")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
