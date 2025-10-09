@@ -1,0 +1,11 @@
+.vs/
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.v9.bin
+*.suo
+*.vsidx
+*.json.cache
