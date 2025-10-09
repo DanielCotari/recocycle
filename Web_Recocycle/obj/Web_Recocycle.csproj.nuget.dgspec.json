@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Web_Recocycle.csproj": {}
+    "C:\\Users\\jakod\\Downloads\\Recocycle20\\Web_Recocycle\\Web_Recocycle.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Web_Recocycle.csproj": {
+    "C:\\Users\\jakod\\Downloads\\Recocycle20\\Web_Recocycle\\Web_Recocycle.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Web_Recocycle.csproj",
+        "projectUniqueName": "C:\\Users\\jakod\\Downloads\\Recocycle20\\Web_Recocycle\\Web_Recocycle.csproj",
         "projectName": "Web_Recocycle",
-        "projectPath": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\Web_Recocycle.csproj",
+        "projectPath": "C:\\Users\\jakod\\Downloads\\Recocycle20\\Web_Recocycle\\Web_Recocycle.csproj",
         "packagesPath": "C:\\Users\\jakod\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jakod\\Downloads\\OtraVez\\Web_Recocycle\\Web_Recocycle\\obj\\",
+        "outputPath": "C:\\Users\\jakod\\Downloads\\Recocycle20\\Web_Recocycle\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

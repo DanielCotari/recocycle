@@ -17,85 +17,85 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Web_Recocycle
 build_property.RootNamespace = Web_Recocycle
-build_property.ProjectDir = C:\Users\jakod\Downloads\OtraVez\Web_Recocycle\Web_Recocycle\
+build_property.ProjectDir = C:\Users\jakod\Downloads\Recocycle20\Web_Recocycle\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\jakod\Downloads\OtraVez\Web_Recocycle\Web_Recocycle
+build_property.MSBuildProjectDirectory = C:\Users\jakod\Downloads\Recocycle20\Web_Recocycle
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Administrador/CrudEmpresa.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Administrador/CrudEmpresa.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxDcnVkRW1wcmVzYS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Administrador/Index.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Administrador/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Administrador/LoginAdministrador.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Administrador/LoginAdministrador.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxMb2dpbkFkbWluaXN0cmFkb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Administrador/ModificarEmpresa.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Administrador/ModificarEmpresa.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxNb2RpZmljYXJFbXByZXNhLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Administrador/Premio.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Administrador/Premio.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxQcmVtaW8uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Administrador/Ranking.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Administrador/Ranking.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxSYW5raW5nLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Administrador/RegistrarEmpresa.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Administrador/RegistrarEmpresa.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5pc3RyYWRvclxSZWdpc3RyYXJFbXByZXNhLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Home/Index.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Home/InicioSesionUsuario.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Home/InicioSesionUsuario.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmljaW9TZXNpb25Vc3VhcmlvLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Home/Privacy.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Home/RegistroUsuario.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Home/RegistroUsuario.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxSZWdpc3Ryb1VzdWFyaW8uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Shared/Error.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Usuario/PerfilReciclador.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Usuario/PerfilReciclador.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xQZXJmaWxSZWNpY2xhZG9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Usuario/RegistroReciclaje.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Usuario/RegistroReciclaje.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xSZWdpc3Ryb1JlY2ljbGFqZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/_ViewImports.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/_ViewStart.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/jakod/Downloads/OtraVez/Web_Recocycle/Web_Recocycle/Views/Shared/_Layout.cshtml]
+[C:/Users/jakod/Downloads/Recocycle20/Web_Recocycle/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-achjcw9jgy

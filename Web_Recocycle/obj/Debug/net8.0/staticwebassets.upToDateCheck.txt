@@ -1,5 +1,6 @@
 wwwroot\css\EstilosAdministrador\admin.css
 wwwroot\css\EstilosAdministrador\Datos.css
+wwwroot\css\EstilosAdministrador\global.css
 wwwroot\css\EstilosAdministrador\ModificarEmpresa.css
 wwwroot\css\EstilosAdministrador\premio.css
 wwwroot\css\EstilosAdministrador\RakingGeneral.css
@@ -13,9 +14,15 @@ wwwroot\css\styleBienvenido.css
 wwwroot\css\styleInicioSesionUsuario.css
 wwwroot\favicon.ico
 wwwroot\imagenes\default-logo.png
+wwwroot\imagenes\Desplegable.png
+wwwroot\imagenes\Empresa.png
 wwwroot\imagenes\FondoPantalla.jpg
+wwwroot\imagenes\home.png
+wwwroot\imagenes\icono.png
 wwwroot\imagenes\Logo.png
 wwwroot\imagenes\PerfilPredeterminado.jpg
+wwwroot\imagenes\Premio.png
+wwwroot\imagenes\Ranking.png
 wwwroot\js\scriptRegistroUsuario.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css

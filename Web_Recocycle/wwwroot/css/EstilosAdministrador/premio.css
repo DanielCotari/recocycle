@@ -1,179 +1,471 @@
-﻿/* style.css */
-
-/* General Reset */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', sans-serif;
-}
-
-body {
-    background-color: #f4f6f8;
-    color: #333;
-}
-
-/* Container Layout */
-.container {
-    display: flex;
-    height: 100vh;
-}
-
-/* Sidebar */
-.sidebar {
-    width: 240px;
-    background-color: #0B3D0B;
-    color: #ecf0f1;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-}
-
-.menu-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 30px;
-}
-
-.menu-text {
-    font-size: 1.2rem;
-    font-weight: bold;
-}
-
-.menu-icon {
-    font-size: 1.2rem;
-    cursor: pointer;
-}
-
-.menu-nav {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.menu-item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: #ecf0f1;
-    padding: 10px;
-    border-radius: 5px;
-    transition: background 0.3s;
-}
-
-    .menu-item:hover {
-        background-color: #34495e;
-    }
-
-    .menu-item.active {
-        background-color: #1abc9c;
-        color: #fff;
-    }
-
-/* Main Content */
-.main-content {
-    flex: 1;
-    padding: 40px;
-    background-color: #fff;
-    overflow-y: auto;
-}
-
-.content-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 30px;
-}
-
-    .content-header h1 {
-        font-size: 2rem;
-        color: #2c3e50;
-    }
-
-.recycle-icon {
-    font-size: 1.5rem;
-    color: #27ae60;
-    cursor: pointer;
-}
-
-
-.prize-form {
-    background-color: #f9f9f9;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.05);
-}
-
-    .prize-form h2 {
-        margin-bottom: 20px;
-        color: #34495e;
-    }
-
-.form-group {
-    margin-bottom: 20px;
-}
-
-label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: 600;
-}
-
-.form-input {
+﻿.admin-anuncio {
+    background-color: #e0f2e9;
+    overflow: hidden;
     width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-.date-input-wrapper {
+    min-width: 1440px;
+    min-height: 855px;
     position: relative;
 }
 
-.date-input {
-    padding-right: 35px;
-}
 
-.calendar-icon {
-    position: absolute;
-    right: 10px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #7f8c8d;
-}
 
-.upload-area {
-    margin: 30px 0;
-    text-align: center;
-    color: #7f8c8d;
-}
-
-.upload-icon {
-    font-size: 2.5rem;
-    position: relative;
-}
-
-.upload-arrow {
-    position: absolute;
-    top: -10px;
-    right: -10px;
-    font-size: 1.2rem;
-    color: #3498db;
-}
-
-.submit-btn {
-    background-color: #1abc9c;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background 0.3s;
-}
-
-    .submit-btn:hover {
-        background-color: #16a085;
+    .admin-anuncio .rectangle {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 335px;
+        height: 867px;
+        background-color: #0b3d0b;
     }
+    .admin-anuncio .encabezado-premio {
+        position: absolute;
+        top: 100px;
+        left: 400px;
+        width: 600px;
+        z-index: 1;
+    }
+
+    .admin-anuncio .formulario-container {
+        position: absolute;
+        top: 400px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 600px;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+    }
+
+    .admin-anuncio .formulario-premio {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .admin-anuncio .form-row {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+    }
+
+        .admin-anuncio .form-row label {
+            width: 130px;
+            font-weight: bold;
+            color: #0b3d0b;
+            text-align: right;
+        }
+
+        .admin-anuncio .form-row input {
+            flex: 1;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            background-color: #D9D9D9;
+            font-size: 16px;
+        }
+
+
+    .admin-anuncio .text-wrapper-6 {
+        cursor: pointer;
+        text-align: center;
+        font-weight: bold;
+        color: white;
+        background-color: #0b3d0b;
+        padding: 10px 20px;
+        border-radius: 8px;
+        width: 200px;
+        margin: 20px auto 0 auto;
+    }
+
+
+
+
+
+
+
+    .admin-anuncio .div {
+        position: absolute;
+        top: 304px;
+        left: 0;
+        width: 326px;
+        height: 97px;
+        background-color: #0b3d0b;
+    }
+
+    .admin-anuncio .rectangle-2 {
+        position: absolute;
+        top: 187px;
+        left: -12px;
+        width: 347px;
+        height: 109px;
+        background-color: #0b3d0b;
+    }
+
+    .admin-anuncio .rectangle-3 {
+        position: absolute;
+        top: 101px;
+        left: -2px;
+        width: 334px;
+        height: 88px;
+        background-color: #0b3d0b;
+    }
+
+    .admin-anuncio .text-wrapper {
+        position: absolute;
+        top: 0;
+        left: 16px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 30px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .rectangle-4 {
+        position: absolute;
+        top: 421px;
+        left: 1px;
+        width: 334px;
+        height: 120px;
+        background-color: #37810f;
+    }
+
+    .admin-anuncio .text-wrapper-2 {
+        position: absolute;
+        top: 218px;
+        left: 101px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .text-wrapper-3 {
+        position: absolute;
+        top: 340px;
+        left: 100px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .menu {
+        position: absolute;
+        top: 11px;
+        left: 280px;
+        width: 41px;
+        height: 41px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .tabla-de {
+        position: absolute;
+        top: 218px;
+        left: 39px;
+        width: 62px;
+        height: 62px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .line {
+        top: 295px;
+        left: 15px;
+        position: absolute;
+        width: 319px;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .text-wrapper-4 {
+        position: absolute;
+        top: 114px;
+        left: 101px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .casa {
+        position: absolute;
+        top: 124px;
+        left: 51px;
+        width: 49px;
+        height: 49px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .img {
+        top: 191px;
+        left: 15px;
+        position: absolute;
+        width: 319px;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .line-2 {
+        top: 419px;
+        left: 15px;
+        position: absolute;
+        width: 319px;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .text-wrapper-5 {
+        position: absolute;
+        top: 462px;
+        left: 101px;
+        width: 149px;
+        height: 73px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #ffffff;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .line-3 {
+        top: 541px;
+        left: 16px;
+        position: absolute;
+        width: 319px;
+        height: 2px;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .empresa {
+        position: absolute;
+        top: 340px;
+        left: 39px;
+        width: 61px;
+        height: 61px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .premio {
+        position: absolute;
+        top: 456px;
+        left: 39px;
+        width: 61px;
+        height: 61px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .rectangle-5 {
+        position: absolute;
+        top: 0;
+        left: 335px;
+        width: 1105px;
+        height: 855px;
+        background-color: #e0f2e9;
+        border-radius: 5px;
+    }
+
+    .admin-anuncio .REGISTRO-DE-EMPRESA {
+        position: absolute;
+        top: 26px;
+        left: 321px;
+        width: 441px;
+        font-family: "Inter-BlackItalic", Helvetica;
+        font-weight: 900;
+        font-style: italic;
+        color: #000000;
+        font-size: 30px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .rectangle-6 {
+        position: absolute;
+        top: 124px;
+        left: 398px;
+        width: 980px;
+        height: 683px;
+        background-color: #e0f2e9;
+        border-radius: 10px;
+        border: 1px solid;
+        border-color: #000000;
+        backdrop-filter: blur(2px) brightness(100%);
+        -webkit-backdrop-filter: blur(2px) brightness(100%);
+    }
+
+    .admin-anuncio .component {
+        position: absolute;
+        top: 683px;
+        left: 774px;
+        width: 243px;
+        height: 48px;
+        background-color: #37810f;
+        border-radius: 5px;
+    }
+
+    .admin-anuncio .aceptar {
+        position: absolute;
+        width: 100%;
+        height: 100.00%;
+        top: -2.08%;
+        left: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-text-stroke: 1px #000000;
+        font-family: "Inter-BoldItalic", Helvetica;
+        font-weight: 700;
+        font-style: italic;
+        color: #fafafa;
+        font-size: 20px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .image {
+        position: absolute;
+        top: 403px;
+        left: 835px;
+        width: 100px;
+        height: 148px;
+        aspect-ratio: 0.68;
+    }
+
+    .admin-anuncio .text-wrapper-6 {
+        position: absolute;
+        top: 692px;
+        left: 800px;
+        font-family: "Inter-Black", Helvetica;
+        font-weight: 900;
+        color: #ffffff;
+        font-size: 25px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+        white-space: nowrap;
+    }
+
+    .admin-anuncio .text-wrapper-7 {
+        position: absolute;
+        top: 143px;
+        left: 787px;
+        font-family: "Inter-Black", Helvetica;
+        font-weight: 900;
+        color: #000000;
+        font-size: 25px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+        white-space: nowrap;
+    }
+
+    .admin-anuncio .image-2 {
+        position: absolute;
+        top: 14px;
+        left: 1269px;
+        width: 109px;
+        height: 109px;
+        aspect-ratio: 1;
+        object-fit: cover;
+    }
+
+    .admin-anuncio .frame {
+        position: absolute;
+        top: 224px;
+        left: 849px;
+        width: 139px;
+        height: 32px;
+    }
+
+    .admin-anuncio .rectangle-7 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 131px;
+        height: 41px;
+    }
+
+    .admin-anuncio .text-wrapper-8 {
+        position: absolute;
+        top: 7px;
+        left: 20px;
+        width: 119px;
+        font-family: "Inter-Black", Helvetica;
+        font-weight: 900;
+        color: #000000;
+        font-size: 12px;
+        text-align: center;
+        letter-spacing: 0;
+        line-height: normal;
+    }
+
+    .admin-anuncio .frame-2 {
+        position: absolute;
+        top: 3px;
+        left: 14px;
+        width: 25px;
+        height: 25px;
+        background-image: url(./img/image-10.png);
+        background-size: cover;
+        background-position: 50% 50%;
+    }
+
+    .admin-anuncio .rectangle-8 {
+        position: absolute;
+        top: 178px;
+        left: 853px;
+        width: 131px;
+        height: 41px;
+    }
+
